@@ -1,0 +1,16 @@
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Private keys
+private.pem
+keys/private.pem
+
+# Generated CLI artifacts
+*.sig
+*.hyb
+*.dec
